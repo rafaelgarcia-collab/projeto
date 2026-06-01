@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unidade Polo</title>
+<link rel="stylesheet" href="beleza.css">
+<link rel="stylesheet" href="script.js">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <div class="logo">Unidade Polo</div>
+    <nav>
+        <a href="#cursos">Cursos</a>
+        <a href="#beneficios">Diferenciais</a>
+        <a href="#contato">Contato</a>
+        <a href="#contato">login</a>
+        <a href="#moeda">PoloCoin</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-text">
+        <h1>Construa seu futuro no Unidade Polo</h1>
+        <p>Educação moderna </p>
+        <button onclick="scrollToForm()">Inscreva-se</button>
+    </div>
+</section>
+
+<!-- CURSOS -->
+<section id="cursos" class="cursos">
+    <h2>Nossos Cursos</h2>
+    <div class="cards">
+
+
+
+        <div class="card">
+            <h3>programação IA</h3>
+            <p> automação e tecnologias do futuro</p>
+        </div>
+
+        <div class="card">
+            <h3>Desenvolvimento de Sistemas</h3>
+            <p>Criação de sites, apps e sistemas completos</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ADICIONE ESSA SEÇÃO ABAIXO DOS CURSOS -->
+
+<section id="moeda" class="moeda">
+    <h2>Moeda Digital Escolar</h2>
+
+    <div class="saldo-box">
+        <h3>Seu saldo</h3>
+        <p><span id="saldo">100</span> PoloCoin</p>
+    </div>
+
+    <div class="lojas">
+
+        <!-- CANTINA -->
+        <div class="loja">
+            <h3>🍔 Cantina</h3>
+
+            <div class="item">
+                <p>Brownie - 25 PC</p>
+                <button onclick="comprar(25)">Comprar</button>
+            </div>
+
+            <div class="item">
+                <p>Refrigerante - 10 PC</p>
+                <button onclick="comprar(10)">Comprar</button>
+            </div>
+
+            <div class="item">
+                <p>Salgado - 45 PC</p>
+                <button onclick="comprar(15)">Comprar</button>
+            </div>
+        </div>
+
+        <!-- LIVRARIA -->
+        <div class="loja">
+            <h3>📚 Livraria</h3>
+
+            <div class="item">
+                <p>Caderno - 30 PC</p>
+                <button onclick="comprar(30)">Comprar</button>
+            </div>
+
+            <div class="item">
+                <p>Caneta - 8 PC</p>
+                <button onclick="comprar(8)">Comprar</button>
+            </div>
+
+            <div class="item">
+                <p>Mochila - 80 PC</p>
+                <button onclick="comprar(80)">Comprar</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- FORMULÁRIO -->
+<section id="contato" class="formulario">
+    <h2>Faça sua inscrição</h2>
+    <form>
+        <input type="text" placeholder="Nome completo" required>
+        <input type="email" placeholder="Email" required>
+        <input type="tel" placeholder="Telefone" required>
+        <select>
+            <option>Escolha o curso</option>
+            <option>Ensino Fundamental</option>
+            <option>Ensino Médio</option>
+            <option>Inteligência Artificial</option>
+            <option>Desenvolvimento de Sistemas</option>
+        </select>
+        <button type="submit">Enviar</button>
+    </form>
+</section>
+
+<!-- RODAPÉ -->
+<footer>
+    <p>© 2026 Colégio Unidade Polo - Todos os direitos reservados</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
